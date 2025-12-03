@@ -74,7 +74,7 @@ class DatabaseSeeder extends Seeder
                 ]);
             }
 
-            // 2 attendance session untuk tenant
+            // 3 attendance session untuk tenant
             $sessions = [
                 [
                     'name' => 'Pagi',
@@ -88,6 +88,12 @@ class DatabaseSeeder extends Seeder
                     'end_time' => '15:00:00',
                     'tenant_id' => $tenant->id,
                 ],
+                [
+                    'name' => 'Testing',
+                    'start_time' => '07:00:00',
+                    'end_time' => '22:00:00',
+                    'tenant_id' => $tenant->id,
+                ]
             ];
             foreach ($sessions as $session) {
                 AttendanceSession::create($session);
